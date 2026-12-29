@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>جاكت جلد استندر</title>
-<meta name="claude:search" content="صفحة بيع بالعربي لجاكت جلد استندر رجالي بسعر 1150 جنيه. الزائر يختار اللون فتتغير صورة الموديل وخلفية الصفحة، ويحرك مؤشر الوزن فيظهر مقاسه، وبعدها يكمل الطلب. Arabic product landing page for a men's leather jacket with colour picker and size finder.">
+<meta name="claude:search" content="صفحة بيع بالعربي لجاكت جلد استندر رجالي بسعر 1150 جنيه. صور الجاكت وتفاصيله في الأول، وتحت الزائر يختار اللون والمقاس ويملا فورم الشراء. Arabic product landing page for a men's leather jacket with colour picker and size finder.">
 <style>
 @font-face{font-family:Alexandria;src:url(ar.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200F,U+FB50-FDFF,U+FE70-FEFC}
 @font-face{font-family:Alexandria;src:url(la.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-200B,U+2010-206F}
@@ -30,11 +30,11 @@ img{display:block;max-width:100%}
 .hero .btn{background:#fff;color:var(--ink)}
 .hero :focus-visible{outline-color:#fff}
 
-.pick{background:var(--g);transition:background .35s}
-.pick .in{display:grid;gap:28px}
-.big{display:grid;place-items:center;min-height:150px}
-.big b{font-weight:900;font-size:clamp(120px,40vw,250px);line-height:.95;color:var(--d);transition:color .35s}
-.ctl{display:grid;gap:30px;align-content:center}
+.cols{background:#f1efee}
+.cols .in{display:grid;gap:28px}
+.four{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.four img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 12%;border-radius:4px}
+.four figcaption{font-weight:700;padding-top:8px}
 fieldset{border:0;padding:0}
 legend,.lab{font-weight:700;font-size:18px;padding:0;margin-bottom:10px;display:block}
 .sw,.sz{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
@@ -69,14 +69,19 @@ details{border-bottom:1px solid #cbc5c2}
 summary{cursor:pointer;font-weight:700;font-size:18px;padding:18px 0;min-height:44px}
 details p{padding-bottom:20px}
 
-.buy{background:var(--d);color:#fff;transition:background .35s}
-.buy .in{display:grid;gap:22px;padding-bottom:120px}
-.sum{display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:center;background:var(--g);color:var(--ink);border-radius:14px;padding:16px;transition:background .35s}
-.sum img{width:110px;height:110px;object-fit:cover;border-radius:8px}
-.sum b{font-size:20px;display:block}
-.buy .btn{background:#fff;color:var(--ink)}
-.buy :focus-visible{outline-color:#fff}
-#note{font-weight:500}
+.buy{background:var(--g);transition:background .35s}
+.buy .in{display:grid;gap:28px}
+.see img{width:100%;height:min(60svh,560px);object-fit:cover;object-position:50% 8%;border-radius:4px}
+form{display:grid;gap:28px;align-content:start}
+.fields{display:grid;gap:18px}
+.t{width:100%;min-height:54px;padding:12px 14px;border:1px solid #6f6662;border-radius:10px;background:#fff;color:var(--ink);font:500 17px/1.6 Alexandria,Tahoma,sans-serif}
+.t[dir=ltr]{text-align:right}
+.t::placeholder{color:#6f6662}
+.t[aria-invalid=true]{border:2px solid #a3160f}
+.err{color:#7d0f0a;font-weight:700;font-size:15px;padding-top:8px}.err:empty{display:none}
+.sum{display:flex;justify-content:space-between;gap:16px;align-items:baseline;border-top:2px solid var(--ink);padding-top:16px;font-weight:500}
+.sum b{font-size:26px;font-weight:800;white-space:nowrap}
+#note{font-weight:700}#note:empty{display:none}
 
 .bar{position:fixed;inset:auto 0 0;z-index:5;background:#fff;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;box-shadow:0 -6px 24px rgb(0 0 0/.16);transition:transform .25s}
 .bar.off{transform:translateY(110%);visibility:hidden}
@@ -88,10 +93,11 @@ details p{padding-bottom:20px}
  .hero{grid-template-columns:1fr 1fr;min-height:min(92svh,820px)}
  .hero img{height:100%;max-height:820px;order:2;object-position:50% 2%}
  .hero>div{align-content:center;padding:60px max(5vw,calc((100vw - 1120px)/2)) 60px 6vw;padding-inline:max(20px,calc((100vw - 1120px)/2)) 6vw}
- .hero fieldset{max-width:400px}.hero .btn{justify-self:start;padding-inline:44px}
- .pick .in{grid-template-columns:1.1fr 1fr;gap:64px}
+ .hero .btn{justify-self:start;padding-inline:44px}
+ .four{grid-template-columns:repeat(4,1fr);gap:20px}
  .shots{grid-template-columns:repeat(3,1fr);gap:28px}
- .buy .in{max-width:760px}
+ .buy .in{grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+ .see{position:sticky;top:24px}.see img{height:min(86svh,760px)}
  .bar{padding-inline:max(20px,calc((100vw - 1120px)/2));grid-template-columns:auto 260px;justify-content:space-between}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
@@ -99,28 +105,23 @@ details p{padding-bottom:20px}
 </head>
 <body>
 <header class="hero">
- <img id="jk" src="img/black.webp" width="1152" height="2048" alt="موديل لابس جاكت جلد استندر أسود" fetchpriority="high">
+ <img src="img/black.webp" width="1152" height="2048" alt="موديل لابس جاكت جلد استندر أسود" fetchpriority="high">
  <div>
   <h1>جاكت جلد استندر</h1>
   <p class="price">1150 <small>جنيه</small></p>
-  <fieldset><legend>اللون: <span id="cn">أسود</span></legend><div class="sw" id="sw"></div></fieldset>
-  <a class="btn" href="#pick">اعرف مقاسك واطلب</a>
+  <a class="btn" href="#buy">اطلب الجاكت</a>
   <p>قصة كلاسيك تمشي مع الجينز والكاجوال طول الموسم. جلد مستورد معالج ضد التقشير، ومتبطن ستان.</p>
  </div>
 </header>
 
 <main>
-<section class="pick" id="pick"><div class="in">
- <div class="big" aria-hidden="true"><b id="bz" dir="ltr">XL</b></div>
- <div class="ctl">
-  <h2>حرّك المؤشر على وزنك، ومقاسك يطلع</h2>
-  <div>
-   <label class="lab" for="kg">وزنك: <output id="kgv" for="kg">78</output> كجم</label>
-   <input type="range" id="kg" min="55" max="115" value="78">
-   <p id="fit" aria-live="polite"></p>
-  </div>
-  <fieldset><legend>المقاس</legend><div class="sz" id="sz"></div></fieldset>
-  <a class="btn" href="#buy">كمّل بالمقاس ده</a>
+<section class="cols"><div class="in">
+ <h2>أربع ألوان، كلهم من L لـ 3XL</h2>
+ <div class="four">
+  <figure><img src="img/black.webp" width="1152" height="2048" loading="lazy" alt="الجاكت الأسود على الموديل"><figcaption>أسود</figcaption></figure>
+  <figure><img src="img/olive.webp" width="1152" height="2048" loading="lazy" alt="الجاكت الزيتي على الموديل"><figcaption>زيتي</figcaption></figure>
+  <figure><img src="img/burgundy.webp" width="1152" height="2048" loading="lazy" alt="الجاكت البرجندي على الموديل"><figcaption>برجندي</figcaption></figure>
+  <figure><img src="img/brown.webp" width="1152" height="2048" loading="lazy" alt="الجاكت البني الغامق على الموديل"><figcaption>بني غامق</figcaption></figure>
  </div>
 </div></section>
 
@@ -141,10 +142,26 @@ details p{padding-bottom:20px}
 </div></section>
 
 <section class="buy" id="buy"><div class="in">
- <h2>اختيارك جاهز</h2>
- <div class="sum"><img id="sj" src="img/black-s.webp" width="110" height="110" alt=""><p><b>جاكت جلد استندر</b><span id="st"></span><br><span>1150 جنيه</span></p></div>
- <a class="btn" id="go" href="#buy">اطلب الجاكت</a>
- <p id="note" role="status"></p>
+ <figure class="see"><img id="jk" src="img/black.webp" width="1152" height="2048" loading="lazy" alt=""></figure>
+ <form id="f" novalidate>
+  <h2>اختار واطلب</h2>
+  <fieldset><legend>اللون: <span id="cn">أسود</span></legend><div class="sw" id="sw"></div></fieldset>
+  <div>
+   <label class="lab" for="kg">وزنك: <output id="kgv" for="kg">78</output> كجم</label>
+   <input type="range" id="kg" min="55" max="115" value="78">
+   <p id="fit" aria-live="polite"></p>
+  </div>
+  <fieldset><legend>المقاس</legend><div class="sz" id="sz"></div></fieldset>
+  <div class="fields">
+   <div><label class="lab" for="name">الاسم بالكامل</label><input class="t" id="name" autocomplete="name" aria-describedby="name-e"><p class="err" id="name-e"></p></div>
+   <div><label class="lab" for="phone">رقم الموبايل</label><input class="t" id="phone" type="tel" inputmode="tel" dir="ltr" placeholder="01xxxxxxxxx" autocomplete="tel" aria-describedby="phone-e"><p class="err" id="phone-e"></p></div>
+   <div><label class="lab" for="gov">المحافظة</label><select class="t" id="gov" aria-describedby="gov-e"><option value="">اختار المحافظة</option><option>القاهرة</option><option>الجيزة</option><option>الإسكندرية</option><option>القليوبية</option><option>الدقهلية</option><option>الشرقية</option><option>الغربية</option><option>المنوفية</option><option>البحيرة</option><option>دمياط</option><option>بورسعيد</option><option>الإسماعيلية</option><option>السويس</option><option>الفيوم</option><option>المنيا</option><option>أسيوط</option><option>سوهاج</option><option>قنا</option><option>الأقصر</option><option>أسوان</option><option>مطروح</option><option>كفر الشيخ</option><option>بني سويف</option><option>البحر الأحمر</option><option>الوادي الجديد</option><option>شمال سيناء</option><option>جنوب سيناء</option></select><p class="err" id="gov-e"></p></div>
+   <div><label class="lab" for="addr">العنوان بالتفصيل</label><textarea class="t" id="addr" rows="2" placeholder="المنطقة، الشارع، رقم العمارة والشقة" autocomplete="street-address" aria-describedby="addr-e"></textarea><p class="err" id="addr-e"></p></div>
+  </div>
+  <p class="sum"><span id="st"></span><b>1150 جنيه</b></p>
+  <button class="btn" type="submit">اطلب الجاكت</button>
+  <p id="note" role="status"></p>
+ </form>
 </div></section>
 </main>
 
@@ -152,8 +169,8 @@ details p{padding-bottom:20px}
 
 <script>
 {
- // حط هنا رابط صفحة المنتج في متجر Easy Orders
- const ORDER_URL = "";
+ // عنوان السيرفر اللي بيستقبل الطلب ويسجله في Easy Orders. مفتاح المتجر يفضل على السيرفر ومايتكتبش هنا.
+ const ORDER_ENDPOINT = "";
  const $=i=>document.getElementById(i);
  const C=[["black","أسود","#1b1c1f","#bdbab6"],["olive","زيتي","#2b3a2a","#b3bb9c"],["burgundy","برجندي","#4c1c1a","#d3a29b"],["brown","بني غامق","#3a2420","#c9ac97"]];
  const S=[["L",55,70],["XL",70,85],["2XL",85,100],["3XL",100,115]];
@@ -163,7 +180,7 @@ details p{padding-bottom:20px}
  const draw=()=>{
   const [k,n,d,g]=C[c],r=document.documentElement.style;
   r.setProperty("--d",d);r.setProperty("--g",g);
-  $("jk").src=`img/${k}.webp`;$("sj").src=`img/${k}-s.webp`;$("jk").alt="موديل لابس جاكت جلد استندر "+n;$("cn").textContent=n;$("bz").textContent=S[s][0];
+  $("jk").src=`img/${k}.webp`;$("jk").alt="موديل لابس جاكت جلد استندر "+n;$("cn").textContent=n;
   $("st").textContent=`${n}، مقاس ${S[s][0]}`;$("bt").textContent=`${n}، مقاس ${S[s][0]}`;
  };
  const fit=()=>{
@@ -176,14 +193,34 @@ details p{padding-bottom:20px}
  $("sz").addEventListener("change",e=>{s=+e.target.value;const x=S[s],w=+$("kg").value;
   $("fit").innerHTML=w>=x[1]&&w<=x[2]?`مقاسك <b>${x[0]}</b>، مناسب من ${x[1]} لـ ${x[2]} كجم.`:`اخترت <b>${x[0]}</b>، وده للأوزان من ${x[1]} لـ ${x[2]} كجم.`;draw()});
  $("kg").addEventListener("input",fit);
- if(ORDER_URL)$("go").href=ORDER_URL;
- else $("go").addEventListener("click",e=>{e.preventDefault();$("note").textContent="دي نسخة معاينة. زرار الطلب هيشتغل لما نربطه بمتجرك."});
+ const digits=v=>v.replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[^\d+]/g,"").replace(/^(\+|00)?20(?=1)/,"0");
+ const rules={
+  name:v=>v.trim().length>=3?"":"اكتب اسمك بالكامل.",
+  phone:v=>/^01[0125]\d{8}$/.test(digits(v))?"":"اكتب رقم موبايل مصري من 11 رقم، يبدأ بـ 01.",
+  gov:v=>v?"":"اختار المحافظة.",
+  addr:v=>v.trim().length>=8?"":"اكتب العنوان بالتفصيل عشان المندوب يوصلك."
+ };
+ const check=k=>{const m=rules[k]($(k).value);$(k+"-e").textContent=m;$(k).setAttribute("aria-invalid",!!m);return !m};
+ for(const k in rules)$(k).addEventListener("input",()=>{if($(k).getAttribute("aria-invalid")==="true")check(k)});
+ $("f").addEventListener("submit",async e=>{
+  e.preventDefault();$("note").textContent="";
+  const bad=Object.keys(rules).filter(k=>!check(k));
+  if(bad.length){$(bad[0]).focus();return}
+  if(!ORDER_ENDPOINT){$("note").textContent="البيانات كاملة. دي نسخة معاينة، فالطلب متبعتش ومتسجلش.";return}
+  const b=$("f").querySelector("button");b.disabled=true;
+  try{
+   const q=await fetch(ORDER_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({color:C[c][1],size:S[s][0],full_name:$("name").value.trim(),phone:digits($("phone").value),government:$("gov").value,address:$("addr").value.trim()})});
+   if(!q.ok)throw 0;
+   $("note").textContent="طلبك اتسجل.";
+  }catch{$("note").textContent="الطلب متسجلش. راجع الإنترنت وجرب تاني.";b.disabled=false}
+ });
  const vis=new Set(),io=new IntersectionObserver(es=>{es.forEach(e=>vis[e.isIntersecting?"add":"delete"](e.target));$("bar").classList.toggle("off",vis.size>0)});
- [document.querySelector(".hero"),$("pick"),$("buy")].forEach(e=>io.observe(e));
+ [document.querySelector(".hero"),$("buy")].forEach(e=>io.observe(e));
 
  fit();
  addEventListener("load",()=>C.forEach(x=>{new Image().src=`img/${x[0]}.webp`}));
 }
 </script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
