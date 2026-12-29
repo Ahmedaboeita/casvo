@@ -12,7 +12,7 @@ for i, (k, n, d, g) in enumerate(C):
     on = f'#product-id:has(form>div:first-child .button_variation:nth-child({i+1})[aria-checked=true])'
     css += f'\n{on}{{--d:{d};--g:{g}}}'
     if i: css += f'{on} .cj .x0{{display:none!important}}{on} .cj .x{i}{{display:block!important}}'
-css += '\n.cj .four{grid-template-columns:repeat(3,1fr)!important}.cj .hero img{object-position:50% 12%}.cj .see img{object-position:50% 12%}.cj .ship{font-weight:700}'
+css += '\n.cj .four{grid-template-columns:repeat(3,1fr)!important}.cj .hero img{object-position:50% 12%}.cj .see img{object-position:50% 12%}.cj .ship{font-weight:700}#product-id :is(s,del,.line-through){display:none!important}'
 def pics(lazy): return ''.join(f'<img class="x x{i}" src="{img}{k}.webp" width="1100" height="1467" alt="شاب لابس جاكت جلد بالجيوب {n}"' + (' loading="lazy"' if i or lazy else ' fetchpriority="high"') + '>' for i, (k, n, d, g) in enumerate(C))
 four = ''.join(f'<figure><img src="{img}{k}.webp" width="1100" height="1467" loading="lazy" alt="الجاكت {n} ملبوس"><figcaption>{n}</figcaption></figure>' for k, n, d, g in C)
 shot = lambda f, w, h, a, b, t: f'<figure><img src="{img}{f}.webp" loading="lazy" width="{w}" height="{h}" alt="{a}"><figcaption><b>{b}</b>{t}</figcaption></figure>'
