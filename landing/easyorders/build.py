@@ -36,7 +36,7 @@ C=[('black','أسود','#1b1c1f','#bdbab6'),('olive','زيتي','#2b3a2a','#b3bb
 F='#product-id>div:has(.button_variation)'
 rules+='''
 body{--d:#1b1c1f;--g:#bdbab6}
-.cj .cols,.cj .fit,.cj .ask,.cj .see{clip-path:inset(0 -100vmax)}.cj .cols,.cj .ask{box-shadow:0 0 0 100vmax #f1efee}.cj .fit,.cj .see{box-shadow:0 0 0 100vmax var(--g)}
+.cj .cols,.cj .fit,.cj .ask,.cj .see{clip-path:inset(0 -100vmax)}.cj .cols,.cj .ask{box-shadow:0 0 0 100vmax #f1efee}.cj .fit,.cj .see{box-shadow:0 0 0 100vmax var(--g)}.cj .see{clip-path:inset(0 -100vmax -16px)}#product-id>div:has(.button_variation){position:relative}#product-id>div:has(.button_variation) :is(s,del,.line-through){color:#1d1614!important}
 .cj .x{display:none!important}.cj .x0{display:block!important}
 .cj .see{background:var(--g);padding:28px 20px 0;transition:background .35s}.cj .see img{width:100%;max-width:576px;margin-inline:auto;height:min(46svh,460px);object-fit:cover;object-position:50% 9%;border-radius:4px}
 '''+F+'''{background:var(--g);padding-top:20px!important;box-shadow:0 0 0 100vmax var(--g);clip-path:inset(0 -100vmax);transition:background .35s,box-shadow .35s}
