@@ -1,0 +1,51 @@
+<style>@font-face{font-family:CasvoAlex;src:url(https://cdn.jsdelivr.net/gh/Ahmedaboeita/casvo@f47c5867fa00543ae856884f95dbca6c1b6fa89e/landing/ar.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200F,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:CasvoAlex;src:url(https://cdn.jsdelivr.net/gh/Ahmedaboeita/casvo@f47c5867fa00543ae856884f95dbca6c1b6fa89e/landing/la.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-200B,U+2010-206F}.cj{--ink:#1d1614;direction:rtl;text-align:right;background:#fff;color:var(--ink);font:400 17px/1.75 CasvoAlex,Tahoma,sans-serif}
+.cj *{box-sizing:border-box;min-width:0;font-family:inherit}
+.cj h1,.cj h2,.cj p,.cj figure{margin:0}
+.cj h1{font-weight:800;font-size:clamp(40px,10vw,68px);line-height:1.15;color:#fff}
+.cj h2{font-weight:800;font-size:clamp(28px,6vw,42px);line-height:1.3;text-wrap:balance;color:var(--ink)}
+.cj img{display:block;max-width:100%}
+.cj .in{max-width:1120px;margin-inline:auto;padding:clamp(48px,8vw,96px) 20px}
+.cj .btn{display:flex;align-items:center;justify-content:center;min-height:58px;padding:10px 28px;border:0;border-radius:10px;background:#fff;color:var(--ink);font:700 19px/1.4 CasvoAlex,Tahoma,sans-serif;text-decoration:none;cursor:pointer}
+.cj .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.cj .hero{background:#7d7c7c;color:#fff;display:grid}
+.cj .hero img{width:100%;height:min(56svh,620px);object-fit:cover;object-position:50% 3%}
+.cj .hero>div:not(.ph){background:var(--d);transition:background .35s;padding:22px 20px 28px;display:grid;gap:12px}
+.cj .price{font-weight:800;font-size:34px;line-height:1.3}.cj .price small{font-size:18px;font-weight:500}
+.cj .cols{background:#f1efee}.cj .cols .in,.cj .det .in{display:grid;gap:28px}
+.cj .four{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cj .four img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 12%;border-radius:4px}
+.cj .four figcaption{font-weight:700;padding-top:8px}
+.cj .real{margin-top:-18px}.cj .shots{display:grid;gap:36px}
+.cj .shots img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.cj .shots figcaption{padding-top:14px}.cj .shots figcaption b{display:block;font-size:20px;font-weight:700}
+.cj .fit{background:var(--g);transition:background .35s}.cj .fit .in{max-width:760px}.cj .fit h2{margin-bottom:16px}
+.cj .fit p{display:flex;justify-content:space-between;align-items:center;border-top:2px solid var(--ink);font-weight:700}.cj .fit b{font-size:44px;font-weight:900;line-height:1.5}
+.cj .ask{background:#f1efee}.cj .ask .in{max-width:760px}.cj .ask h2{margin-bottom:18px}
+.cj details{border-bottom:1px solid #cbc5c2}.cj summary{cursor:pointer;font-weight:700;font-size:18px;padding:18px 0}.cj details p{padding-bottom:20px}
+@media(min-width:820px){.cj .hero{grid-template-columns:1fr 1fr}.cj .hero img{height:min(80svh,760px)}.cj .hero .ph{order:2}.cj .hero>div:not(.ph){align-content:center;padding:60px 6vw}.cj .hero .btn{justify-self:start;padding-inline:44px}.cj .four{grid-template-columns:repeat(4,1fr);gap:20px}.cj .shots{grid-template-columns:repeat(3,1fr);gap:28px}}
+body{--d:#232526;--g:#232526}
+.cj .cols,.cj .fit,.cj .ask,.cj .see{clip-path:inset(0 -100vmax)}.cj .cols,.cj .ask{box-shadow:0 0 0 100vmax #f1efee}.cj .fit,.cj .see{box-shadow:0 0 0 100vmax var(--g)}.cj .see{clip-path:inset(0 -100vmax -16px)}#product-id>div:has(.button_variation){position:relative}#product-id>div:has(.button_variation) :is(s,del,.line-through){color:#1d1614!important}
+.cj .x{display:none!important}.cj .x0{display:block!important}
+.cj .see{background:var(--g);padding:28px 20px 0;transition:background .35s}.cj .see img{width:100%;max-width:576px;margin-inline:auto;height:min(46svh,460px);object-fit:cover;object-position:50% 9%;border-radius:4px}
+#product-id>div:has(.button_variation){background:var(--g);padding-top:20px!important;box-shadow:0 0 0 100vmax var(--g);clip-path:inset(0 -100vmax);transition:background .35s,box-shadow .35s}
+@media(prefers-reduced-motion:reduce){.cj *,#product-id>div:has(.button_variation){transition:none!important}}
+#product-id:has(form>div:first-child .button_variation:nth-child(1)[aria-checked=true]){--d:#232526;--g:#232526}
+#product-id:has(form>div:first-child .button_variation:nth-child(2)[aria-checked=true]){--d:#3f2326;--g:#3f2326}#product-id:has(form>div:first-child .button_variation:nth-child(2)[aria-checked=true]) .cj .x0{display:none!important}#product-id:has(form>div:first-child .button_variation:nth-child(2)[aria-checked=true]) .cj .x1{display:block!important}
+#product-id:has(form>div:first-child .button_variation:nth-child(3)[aria-checked=true]){--d:#3a302b;--g:#3a302b}#product-id:has(form>div:first-child .button_variation:nth-child(3)[aria-checked=true]) .cj .x0{display:none!important}#product-id:has(form>div:first-child .button_variation:nth-child(3)[aria-checked=true]) .cj .x2{display:block!important}
+.cj .fit,.cj .fit h2{color:#fff}.cj .fit p{border-color:#ffffff59}#product-id>div:has(.button_variation) :is(.product_name,.product_price,.product_price span){color:#fff!important}
+.cj .four{grid-template-columns:repeat(3,1fr)!important}.cj .hero img{object-position:50% 12%}.cj .see img{object-position:50% 12%}.cj .ship{font-weight:700}#product-id :is(s,del,.line-through){display:none!important}</style>
+<div class="cj"><header class="hero"><div class="ph"><img class="x x0" src="https://cdn.jsdelivr.net/gh/Ahmedaboeita/casvo@cf7d306bce8012edb5846a6125b43cf7684b109c/landing/pocket/img/black.webp" width="1100" height="1467" alt="شاب لابس جاكت جلد بالجيوب أسود" fetchpriority="high"><img class="x x1" src="https://cdn.jsdelivr.net/gh/Ahmedaboeita/casvo@cf7d306bce8012edb5846a6125b43cf7684b109c/landing/pocket/img/burgundy.webp" width="1100" height="1467" alt="شاب لابس جاكت جلد بالجيوب برجندي" loading="lazy"><img class="x x2" src="https://cdn.jsdelivr.net/gh/Ahmedaboeita/casvo@cf7d306bce8012edb5846a6125b43cf7684b109c/landing/pocket/img/brown.webp" width="1100" height="1467" alt="شاب لابس جاكت جلد بالجيوب بني" loading="lazy"></div>
+<div><h1>جاكت جلد بالجيوب</h1><p class="price">999 <small>جنيه</small></p><p class="ship">الشحن مجاني</p><a class="btn" href="#cj-buy">اطلب الجاكت</a><p>جيبين على الصدر، وأستك في الأساور والوسط. جلد مستورد معالج ضد التقشير، ومتبطن ستان.</p></div></header>
+<section class="cols"><div class="in"><h2>تلات ألوان، كلهم من L لـ 3XL</h2><div class="four"><figure><img src="https://cdn.jsdelivr.net/gh/Ahmedaboeita/casvo@cf7d306bce8012edb5846a6125b43cf7684b109c/landing/pocket/img/black.webp" width="1100" height="1467" loading="lazy" alt="الجاكت أسود ملبوس"><figcaption>أسود</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/gh/Ahmedaboeita/casvo@cf7d306bce8012edb5846a6125b43cf7684b109c/landing/pocket/img/burgundy.webp" width="1100" height="1467" loading="lazy" alt="الجاكت برجندي ملبوس"><figcaption>برجندي</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/gh/Ahmedaboeita/casvo@cf7d306bce8012edb5846a6125b43cf7684b109c/landing/pocket/img/brown.webp" width="1100" height="1467" loading="lazy" alt="الجاكت بني ملبوس"><figcaption>بني</figcaption></figure></div></div></section>
+<section class="det"><div class="in"><h2>قرّب وشوف الشغل</h2><div class="shots">
+<figure><img src="https://cdn.jsdelivr.net/gh/Ahmedaboeita/casvo@cf7d306bce8012edb5846a6125b43cf7684b109c/landing/pocket/img/pocket.webp" loading="lazy" width="760" height="950" alt="جيب الصدر والياقة في الجاكت البرجندي"><figcaption><b>جيبين على الصدر</b>كل جيب عليه غطا، والياقة كلاسيك. الصورة من اللون البرجندي.</figcaption></figure>
+<figure><img src="https://cdn.jsdelivr.net/gh/Ahmedaboeita/casvo@cf7d306bce8012edb5846a6125b43cf7684b109c/landing/pocket/img/zip.webp" loading="lazy" width="760" height="950" alt="سوستة الجاكت البرجندي ووسطه الأستك"><figcaption><b>سوستة كاملة ووسط بأستك</b>تلبسه مقفول أو مفتوح. الصورة من اللون البرجندي.</figcaption></figure>
+<figure><img src="https://cdn.jsdelivr.net/gh/Ahmedaboeita/casvo@cf7d306bce8012edb5846a6125b43cf7684b109c/landing/pocket/img/cuff.webp" loading="lazy" width="640" height="800" alt="أسورة الجاكت الأسود الأستك"><figcaption><b>أساور بأستك</b>بتمسك الكم على إيدك. الصورة من اللون الأسود.</figcaption></figure>
+</div></div></section>
+<section class="fit"><div class="in"><h2>مقاسك على وزنك</h2><p><b dir="ltr">L</b><span>من 55 لـ 70 كجم</span></p><p><b dir="ltr">XL</b><span>من 70 لـ 85 كجم</span></p><p><b dir="ltr">2XL</b><span>من 85 لـ 100 كجم</span></p><p><b dir="ltr">3XL</b><span>من 100 لـ 115 كجم</span></p></div></section>
+<section class="ask"><div class="in"><h2>قبل ما تطلب</h2>
+<details open><summary>أنا بين مقاسين، آخد أنهي؟</summary><p>لو وزنك على الحد بين مقاسين، خد الأكبر لو هتلبس تحته تقيل، والأصغر لو بتحبه مظبوط على الجسم.</p></details>
+<details><summary>الخامة إيه؟</summary><p>جلد مستورد معالج ضد التقشير، والبطانة ستان.</p></details>
+<details><summary>الشحن بكام؟</summary><p>الشحن مجاني، والسعر 999 جنيه لكل الألوان والمقاسات.</p></details>
+</div></section>
+<div id="cj-buy"></div><div class="see"><img class="x x0" src="https://cdn.jsdelivr.net/gh/Ahmedaboeita/casvo@cf7d306bce8012edb5846a6125b43cf7684b109c/landing/pocket/img/black.webp" width="1100" height="1467" alt="شاب لابس جاكت جلد بالجيوب أسود" loading="lazy"><img class="x x1" src="https://cdn.jsdelivr.net/gh/Ahmedaboeita/casvo@cf7d306bce8012edb5846a6125b43cf7684b109c/landing/pocket/img/burgundy.webp" width="1100" height="1467" alt="شاب لابس جاكت جلد بالجيوب برجندي" loading="lazy"><img class="x x2" src="https://cdn.jsdelivr.net/gh/Ahmedaboeita/casvo@cf7d306bce8012edb5846a6125b43cf7684b109c/landing/pocket/img/brown.webp" width="1100" height="1467" alt="شاب لابس جاكت جلد بالجيوب بني" loading="lazy"></div></div>
