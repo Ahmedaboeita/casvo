@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>جاكت جلد استندر</title>
+<meta name="claude:search" content="صفحة بيع بالعربي لجاكت جلد استندر رجالي بسعر 1150 جنيه. الزائر يختار اللون فتتغير خلفية الصفحة، ويحرك مؤشر الوزن فيظهر مقاسه، وبعدها يكمل الطلب. Arabic product landing page for a men's leather jacket with colour picker and size finder.">
+<style>
+@font-face{font-family:Alexandria;src:url(ar.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200F,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Alexandria;src:url(la.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-200B,U+2010-206F}
+:root{--g:#c9ac97;--d:#3a2420;--ink:#1d1614}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:400 17px/1.75 Alexandria,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,p,figure,fieldset{margin:0}
+h1{font-weight:800;font-size:clamp(40px,10vw,68px);line-height:1.15}
+h2{font-weight:800;font-size:clamp(28px,6vw,42px);line-height:1.3;text-wrap:balance}
+img{display:block;max-width:100%}
+.in{max-width:1120px;margin-inline:auto;padding:clamp(48px,8vw,96px) 20px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:58px;padding:10px 28px;border:0;border-radius:10px;background:var(--d);color:#fff;font:700 19px/1.4 Alexandria,Tahoma,sans-serif;text-decoration:none;cursor:pointer;transition:background .35s}
+.btn:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+.hero{background:#7d7c7c;color:#fff;display:grid}
+.hero img{width:100%;height:min(54svh,620px);object-fit:cover;object-position:50% 8%}
+.hero div{background:var(--d);padding:22px 20px 28px;display:grid;gap:12px;transition:background .35s}
+.hero p{max-width:34em}
+.price{font-weight:800;font-size:34px;line-height:1.3}
+.price small{font-size:18px;font-weight:500}
+.hero .btn{background:#fff;color:var(--ink)}
+.hero :focus-visible{outline-color:#fff}
+
+.pick{background:var(--g);transition:background .35s}
+.pick .in{display:grid;gap:28px}
+.stage{aspect-ratio:1/1.02;max-width:560px;width:100%;margin-inline:auto;display:grid;place-items:center}
+.stage img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 22px 18px rgb(0 0 0/.28))}
+.ctl{display:grid;gap:30px;align-content:center}
+fieldset{border:0;padding:0}
+legend,.lab{font-weight:700;font-size:18px;padding:0;margin-bottom:10px;display:block}
+.sw,.sz{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.sw label,.sz label{position:relative;cursor:pointer;text-align:center;font-size:14px;font-weight:500;line-height:1.5}
+.sw input,.sz input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.sw i{display:block;height:54px;border-radius:10px;margin-bottom:6px;border:3px solid transparent;background-clip:padding-box}
+.sw :checked+i{box-shadow:0 0 0 3px var(--ink)}
+.sz span{display:grid;place-items:center;min-height:54px;border-radius:10px;background:rgb(255 255 255/.55);font-weight:700;font-size:18px}
+.sz :checked+span{background:var(--ink);color:#fff}
+.sw :focus-visible+i,.sz :focus-visible+span{outline:3px solid var(--ink);outline-offset:4px}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;background:none;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:rgb(0 0 0/.28)}
+input[type=range]::-moz-range-track{height:8px;border-radius:8px;background:rgb(0 0 0/.28)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-13px;border-radius:50%;background:var(--ink);border:4px solid #fff}
+input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:var(--ink);border:4px solid #fff}
+#fit{min-height:3.5em}
+#fit b{font-weight:800}
+
+.det .in{display:grid;gap:36px}
+.shots{display:grid;gap:36px}
+.shots img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+figcaption{padding-top:14px}
+figcaption b{display:block;font-size:20px;font-weight:700}
+
+.ask{background:#f1efee}
+.ask .in{max-width:760px}
+.ask h2{margin-bottom:18px}
+details{border-bottom:1px solid #cbc5c2}
+summary{cursor:pointer;font-weight:700;font-size:18px;padding:18px 0;min-height:44px}
+details p{padding-bottom:20px}
+
+.buy{background:var(--d);color:#fff;transition:background .35s}
+.buy .in{display:grid;gap:22px;padding-bottom:120px}
+.sum{display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:center;background:var(--g);color:var(--ink);border-radius:14px;padding:16px;transition:background .35s}
+.sum img{width:110px;height:110px;object-fit:contain}
+.sum b{font-size:20px;display:block}
+.buy .btn{background:#fff;color:var(--ink)}
+.buy :focus-visible{outline-color:#fff}
+#note{font-weight:500}
+
+.bar{position:fixed;inset:auto 0 0;z-index:5;background:#fff;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;box-shadow:0 -6px 24px rgb(0 0 0/.16);transition:transform .25s}
+.bar.off{transform:translateY(110%);visibility:hidden}
+.bar b{font-size:21px;line-height:1.3;display:block}
+.bar span{font-size:13px;display:block;line-height:1.4}
+.bar .btn{min-height:50px;font-size:17px}
+
+@media(min-width:820px){
+ .hero{grid-template-columns:1fr 1fr;min-height:min(92svh,820px)}
+ .hero img{height:100%;max-height:820px;order:2;object-position:50% 0}
+ .hero div{align-content:center;padding:60px max(5vw,calc((100vw - 1120px)/2)) 60px 6vw;padding-inline:max(20px,calc((100vw - 1120px)/2)) 6vw}
+ .hero .btn{justify-self:start}
+ .pick .in{grid-template-columns:1.1fr 1fr;gap:64px}
+ .shots{grid-template-columns:repeat(3,1fr);gap:28px}
+ .buy .in{max-width:760px}
+ .bar{padding-inline:max(20px,calc((100vw - 1120px)/2));grid-template-columns:auto 260px;justify-content:space-between}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <img src="img/model.webp" width="900" height="1600" alt="شاب لابس جاكت جلد استندر بني غامق فوق هاي كول أسود">
+ <div>
+  <h1>جاكت جلد استندر</h1>
+  <p>قصة كلاسيك من غير زيادات، تلبسه على الجينز أو الكاجوال طول الموسم. جلد مستورد معالج ضد التقشير، ومتبطن ستان.</p>
+  <p class="price">1150 <small>جنيه</small></p>
+  <a class="btn" href="#pick">اختار لونك ومقاسك</a>
+ </div>
+</header>
+
+<main>
+<section class="pick" id="pick"><div class="in">
+ <div class="stage"><img id="jk" src="img/brown.webp" width="866" height="977" alt="جاكت بني غامق"></div>
+ <div class="ctl">
+  <h2>لونك ومقاسك في خطوتين</h2>
+  <fieldset><legend>اللون</legend><div class="sw" id="sw"></div></fieldset>
+  <div>
+   <label class="lab" for="kg">وزنك: <output id="kgv" for="kg">78</output> كجم</label>
+   <input type="range" id="kg" min="55" max="115" value="78">
+   <p id="fit" aria-live="polite"></p>
+  </div>
+  <fieldset><legend>المقاس</legend><div class="sz" id="sz"></div></fieldset>
+  <a class="btn" href="#buy">كمّل بالاختيار ده</a>
+ </div>
+</div></section>
+
+<section class="det"><div class="in">
+ <h2>قرّب وشوف الشغل</h2>
+ <div class="shots">
+  <figure><img src="img/lining.webp" loading="lazy" width="499" height="766" alt="بطانة ستان سودا مضربة جوه الجاكت"><figcaption><b>بطانة ستان</b>متبطن من جوه، فبينزل على اللبس بسهولة. الصورة من اللون الأسود.</figcaption></figure>
+  <figure><img src="img/cuff.webp" loading="lazy" width="522" height="753" alt="كم الجاكت الزيتي وعليه زرار كبس، وتحته الجيب"><figcaption><b>كم بزرار كبس وجيوب جانبية</b>تقفل الكم على إيدك وقت البرد. الصورة من اللون الزيتي.</figcaption></figure>
+  <figure><img src="img/collar.webp" loading="lazy" width="596" height="528" alt="ياقة الجاكت البرجندي وبداية السوستة"><figcaption><b>ياقة كلاسيك وسوستة كاملة</b>تلبسه مقفول أو مفتوح على هاي كول أو تيشيرت. الصورة من اللون البرجندي.</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="ask"><div class="in">
+ <h2>قبل ما تطلب</h2>
+ <details open><summary>أنا بين مقاسين، آخد أنهي؟</summary><p>لو وزنك على الحد بين مقاسين، خد الأكبر لو هتلبس تحته تقيل، والأصغر لو بتحبه مظبوط على الجسم.</p></details>
+ <details><summary>الخامة إيه؟</summary><p>جلد مستورد معالج ضد التقشير، والبطانة ستان.</p></details>
+ <details><summary>إيه الألوان والمقاسات الموجودة؟</summary><p>أسود وزيتي وبرجندي وبني غامق، من L لحد 3XL، للأوزان من 55 لـ 115 كجم. كلهم بنفس السعر.</p></details>
+</div></section>
+
+<section class="buy" id="buy"><div class="in">
+ <h2>اختيارك جاهز</h2>
+ <div class="sum"><img id="sj" src="img/brown.webp" width="110" height="110" alt=""><p><b>جاكت جلد استندر</b><span id="st"></span><br><span>1150 جنيه</span></p></div>
+ <a class="btn" id="go" href="#buy">اطلب الجاكت</a>
+ <p id="note" role="status"></p>
+</div></section>
+</main>
+
+<div class="bar off" id="bar"><p><b>1150 جنيه</b><span id="bt"></span></p><a class="btn" href="#buy">اطلب الجاكت</a></div>
+
+<script>
+{
+ // حط هنا رابط صفحة المنتج في متجر Easy Orders
+ const ORDER_URL = "";
+ const $=i=>document.getElementById(i);
+ const C=[["brown","بني غامق","#3a2420","#c9ac97"],["black","أسود","#17181a","#b9bdc1"],["olive","زيتي","#2b3a2a","#b3bb9c"],["burgundy","برجندي","#4c1c1a","#d3a29b"]];
+ const S=[["L",55,70],["XL",70,85],["2XL",85,100],["3XL",100,115]];
+ let c=0,s=1;
+ $("sw").innerHTML=C.map((x,i)=>`<label><input type="radio" name="color" id="c-${x[0]}" value="${i}"${i?"":" checked"}><i style="background-color:${x[2]}"></i>${x[1]}</label>`).join("");
+ $("sz").innerHTML=S.map((x,i)=>`<label><input type="radio" name="size" id="s-${x[0]}" value="${i}"${i===1?" checked":""}><span dir="ltr">${x[0]}</span></label>`).join("");
+ const draw=()=>{
+  const [k,n,d,g]=C[c],r=document.documentElement.style;
+  r.setProperty("--d",d);r.setProperty("--g",g);
+  $("jk").src=$("sj").src=`img/${k}.webp`;$("jk").alt="جاكت "+n;
+  $("st").textContent=`${n}، مقاس ${S[s][0]}`;$("bt").textContent=`${n}، مقاس ${S[s][0]}`;
+ };
+ const fit=()=>{
+  const w=+$("kg").value,i=S.findIndex(x=>w<=x[2]),x=S[i],edge=w===x[2]&&i<3;
+  $("kgv").textContent=w;s=i;$("s-"+x[0]).checked=true;
+  $("fit").innerHTML=edge?`إنت بين <b>${x[0]}</b> و<b>${S[i+1][0]}</b>. خد الأكبر لو هتلبس تحته تقيل.`:`مقاسك <b>${x[0]}</b>، مناسب من ${x[1]} لـ ${x[2]} كجم.`;
+  draw();
+ };
+ $("sw").addEventListener("change",e=>{c=+e.target.value;draw()});
+ $("sz").addEventListener("change",e=>{s=+e.target.value;const x=S[s],w=+$("kg").value;
+  $("fit").innerHTML=w>=x[1]&&w<=x[2]?`مقاسك <b>${x[0]}</b>، مناسب من ${x[1]} لـ ${x[2]} كجم.`:`اخترت <b>${x[0]}</b>، وده للأوزان من ${x[1]} لـ ${x[2]} كجم.`;draw()});
+ $("kg").addEventListener("input",fit);
+ if(ORDER_URL)$("go").href=ORDER_URL;
+ else $("go").addEventListener("click",e=>{e.preventDefault();$("note").textContent="دي نسخة معاينة. زرار الطلب هيشتغل لما نربطه بمتجرك."});
+ const vis=new Set(),io=new IntersectionObserver(es=>{es.forEach(e=>vis[e.isIntersecting?"add":"delete"](e.target));$("bar").classList.toggle("off",vis.size>0)});
+ [document.querySelector(".hero"),$("pick"),$("buy")].forEach(e=>io.observe(e));
+ fit();
+}
+</script>
+</body>
+</html>
