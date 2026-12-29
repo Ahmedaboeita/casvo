@@ -30,12 +30,12 @@ rules='''.cj{--ink:#1d1614;direction:rtl;text-align:right;background:#fff;color:
 .cj .fit p{display:flex;justify-content:space-between;align-items:center;border-top:2px solid var(--ink);font-weight:700}.cj .fit b{font-size:44px;font-weight:900;line-height:1.5}
 .cj .ask{background:#f1efee}.cj .ask .in{max-width:760px}.cj .ask h2{margin-bottom:18px}
 .cj details{border-bottom:1px solid #cbc5c2}.cj summary{cursor:pointer;font-weight:700;font-size:18px;padding:18px 0}.cj details p{padding-bottom:20px}
-@media(min-width:820px){.cj .hero{grid-template-columns:1fr 1fr}.cj .hero img{height:min(80svh,760px);order:2}.cj .hero>div:not(.ph){align-content:center;padding:60px 6vw}.cj .hero .btn{justify-self:start;padding-inline:44px}.cj .four{grid-template-columns:repeat(4,1fr);gap:20px}.cj .shots{grid-template-columns:repeat(3,1fr);gap:28px}}'''
+@media(min-width:820px){.cj .hero{grid-template-columns:1fr 1fr}.cj .hero img{height:min(80svh,760px)}.cj .hero .ph{order:2}.cj .hero>div:not(.ph){align-content:center;padding:60px 6vw}.cj .hero .btn{justify-self:start;padding-inline:44px}.cj .four{grid-template-columns:repeat(4,1fr);gap:20px}.cj .shots{grid-template-columns:repeat(3,1fr);gap:28px}}'''
 # The store's own colour buttons (first option group in its form) drive the page through :has(), so no script is needed.
 C=[('black','أسود','#1b1c1f','#bdbab6'),('olive','زيتي','#2b3a2a','#b3bb9c'),('burgundy','برجندي','#4c1c1a','#d3a29b'),('brown','بني غامق','#3a2420','#c9ac97')]
 F='#product-id>div:has(.button_variation)'
 rules+='''
-#product-id{--d:#1b1c1f;--g:#bdbab6}
+body{--d:#1b1c1f;--g:#bdbab6}
 .cj .cols,.cj .fit,.cj .ask,.cj .see{clip-path:inset(0 -100vmax)}.cj .cols,.cj .ask{box-shadow:0 0 0 100vmax #f1efee}.cj .fit,.cj .see{box-shadow:0 0 0 100vmax var(--g)}
 .cj .x{display:none!important}.cj .x0{display:block!important}
 .cj .see{background:var(--g);padding:28px 20px 0;transition:background .35s}.cj .see img{width:100%;max-width:576px;margin-inline:auto;height:min(46svh,460px);object-fit:cover;object-position:50% 9%;border-radius:4px}
